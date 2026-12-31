@@ -1,0 +1,11 @@
+# TBS SECURITY CORE — POST-QUANTUM READY ARCHITECTURE
+TRINITY BANK SHIELD · TRINITY AI BUSINESS GROUP
+
+FIPS 203 ML-KEM · FIPS 204 ML-DSA · FIPS 205 SLH-DSA
+IMAX · Radar demo · ES/EN
+
+## Termux
+```bash
+bash setup-termux.sh
+```
+Abre http://127.0.0.1:8080/index.html
